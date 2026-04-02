@@ -1,5 +1,5 @@
 # 💫 About Me:
-eager to learn something new
+I'm passionate about AI and aim to develop a sofware or intelligent system that benefit humanity
 
 
 ## 🌐 Socials:
@@ -18,4 +18,3 @@ eager to learn something new
 ---
 [![](https://visitcount.itsvg.in/api?id=019-mahansa&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
