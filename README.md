@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm passionate about AI and aim to develop a sofware or intelligent system that benefit humanity
+I'm passionate about AI and aim to develop a sofware or intelligent system that benefit humanity.I also have a target to become one of the conglomerate in my country(Indonesia)
 
 
 ## 🌐 Socials:
